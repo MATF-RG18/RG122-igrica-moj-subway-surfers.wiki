@@ -7,3 +7,5 @@ Izvestaji:
 [Izvestaj 3](https://github.com/MATF-RG18/RG122-igrica-moj-subway-surfers/wiki/Izvestaj-3)
 
 [Izvestaj 4](https://github.com/MATF-RG18/RG122-igrica-moj-subway-surfers/wiki/Izvestaj-4)
+
+[Izvestaj 5](https://github.com/MATF-RG18/RG122-igrica-moj-subway-surfers/wiki/Izvestaj-5)
